@@ -1,0 +1,7 @@
+{
+  "name": "notificationsPlugin",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
