@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Tab 1
+     Push Notifications
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -9,9 +9,26 @@
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">Tab 1</ion-title>
+      <ion-title size="large">Push Notifications</ion-title>
     </ion-toolbar>
   </ion-header>
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
+  <div class="ion-padding">
+    <ion-button expand="full" color="primary" (click)="requestPermission()">
+      <ion-label>Request Permission</ion-label>
+    </ion-button>
+
+    <ion-button expand="full" color="secondary" (click)="scheduleNotification1(10)">
+      <ion-label>Schedule Notification (After 10 seconds)</ion-label>
+    </ion-button>
+
+    <ion-button expand="full" color="tertiary" (click)="scheduleNotification2(8)">
+      <ion-label>Schedule Daily Notification (8 AM)</ion-label>
+    </ion-button>
+
+   <ion-button expand="full" color="success" (click)="scheduleNotification3(50)">
+      <ion-label>Schedule Recurring (Every 50 seconds)</ion-label>
+    </ion-button>
+
+  </div>
 </ion-content>
